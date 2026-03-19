@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7ef" />
+      <stop offset="1" stop-color="#eadfd4" />
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#fff3e9" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="28" fill="url(#bg)" />
+  <rect x="48" y="36" width="1104" height="648" rx="24" fill="#ffffff" opacity="0.55" />
+
+  <text x="86" y="96" font-family="Segoe UI, sans-serif" font-size="28" fill="#1f1a17">Bookmark Cleaner</text>
+  <text x="86" y="126" font-family="Segoe UI, sans-serif" font-size="14" fill="#6a5f57">Dashboard Overview</text>
+
+  <rect x="86" y="160" width="360" height="110" rx="18" fill="url(#card)" stroke="#e2d6cc" />
+  <rect x="466" y="160" width="160" height="110" rx="18" fill="url(#card)" stroke="#e2d6cc" />
+  <rect x="646" y="160" width="160" height="110" rx="18" fill="url(#card)" stroke="#e2d6cc" />
+  <rect x="826" y="160" width="160" height="110" rx="18" fill="url(#card)" stroke="#e2d6cc" />
+  <rect x="1006" y="160" width="146" height="110" rx="18" fill="url(#card)" stroke="#e2d6cc" />
+
+  <text x="108" y="195" font-family="Segoe UI, sans-serif" font-size="13" fill="#6a5f57">总书签</text>
+  <text x="108" y="230" font-family="Segoe UI, sans-serif" font-size="24" fill="#1f1a17">1280</text>
+
+  <text x="486" y="195" font-family="Segoe UI, sans-serif" font-size="13" fill="#6a5f57">有效</text>
+  <text x="486" y="230" font-family="Segoe UI, sans-serif" font-size="24" fill="#2d7d5a">1120</text>
+
+  <text x="666" y="195" font-family="Segoe UI, sans-serif" font-size="13" fill="#6a5f57">失效</text>
+  <text x="666" y="230" font-family="Segoe UI, sans-serif" font-size="24" fill="#b63d3d">64</text>
+
+  <text x="846" y="195" font-family="Segoe UI, sans-serif" font-size="13" fill="#6a5f57">重复</text>
+  <text x="846" y="230" font-family="Segoe UI, sans-serif" font-size="24" fill="#c27a2a">72</text>
+
+  <text x="1026" y="195" font-family="Segoe UI, sans-serif" font-size="13" fill="#6a5f57">可疑</text>
+  <text x="1026" y="230" font-family="Segoe UI, sans-serif" font-size="24" fill="#6f4f3a">24</text>
+
+  <rect x="86" y="294" width="102" height="32" rx="16" fill="#d86b4b" />
+  <text x="106" y="315" font-family="Segoe UI, sans-serif" font-size="12" fill="#ffffff">开始扫描</text>
+  <rect x="198" y="294" width="86" height="32" rx="16" fill="#f9efe6" stroke="#e2d6cc" />
+  <text x="222" y="315" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">停止</text>
+  <rect x="294" y="294" width="110" height="32" rx="16" fill="#f9efe6" stroke="#e2d6cc" />
+  <text x="316" y="315" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">重试失败</text>
+  <rect x="414" y="294" width="110" height="32" rx="16" fill="#f9efe6" stroke="#e2d6cc" />
+  <text x="438" y="315" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">白名单管理</text>
+
+  <rect x="86" y="350" width="260" height="300" rx="18" fill="#ffffff" stroke="#e2d6cc" />
+  <text x="108" y="382" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">目录结构</text>
+  <text x="108" y="410" font-family="Segoe UI, sans-serif" font-size="12" fill="#1f1a17">▾ 开发</text>
+  <text x="128" y="434" font-family="Segoe UI, sans-serif" font-size="11" fill="#6a5f57">• 前端</text>
+  <text x="128" y="456" font-family="Segoe UI, sans-serif" font-size="11" fill="#6a5f57">• 后端</text>
+  <text x="108" y="490" font-family="Segoe UI, sans-serif" font-size="12" fill="#1f1a17">▸ 设计</text>
+
+  <rect x="364" y="350" width="788" height="110" rx="16" fill="#fff3e9" stroke="#e2d6cc" />
+  <text x="388" y="386" font-family="Segoe UI, sans-serif" font-size="14" fill="#1f1a17">开发 / 前端 · 失效 (3)</text>
+  <rect x="364" y="474" width="788" height="176" rx="16" fill="#ffffff" stroke="#e2d6cc" />
+  <text x="388" y="510" font-family="Segoe UI, sans-serif" font-size="12" fill="#b63d3d">失效</text>
+  <text x="438" y="510" font-family="Segoe UI, sans-serif" font-size="13" fill="#1f1a17">React 文档（已失效）</text>
+  <text x="388" y="536" font-family="Segoe UI, sans-serif" font-size="11" fill="#6a5f57">https://example.com/react-docs</text>
+</svg>

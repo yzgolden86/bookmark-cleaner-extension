@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7ef" />
+      <stop offset="1" stop-color="#eadfd4" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="28" fill="url(#bg)" />
+  <rect x="60" y="48" width="1080" height="624" rx="24" fill="#ffffff" opacity="0.6" />
+
+  <text x="100" y="100" font-family="Segoe UI, sans-serif" font-size="28" fill="#1f1a17">Whitelist Manager</text>
+  <text x="100" y="130" font-family="Segoe UI, sans-serif" font-size="14" fill="#6a5f57">Manual add, import, export, and bulk remove.</text>
+
+  <rect x="100" y="170" width="1000" height="120" rx="18" fill="#ffffff" stroke="#e2d6cc" />
+  <text x="120" y="205" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">手动添加</text>
+  <rect x="120" y="220" width="360" height="38" rx="10" fill="#ffffff" stroke="#e2d6cc" />
+  <text x="134" y="245" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">https://example.com</text>
+  <rect x="498" y="220" width="90" height="38" rx="16" fill="#f9efe6" stroke="#e2d6cc" />
+  <text x="522" y="245" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">添加</text>
+
+  <text x="620" y="205" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">批量导入</text>
+  <rect x="620" y="220" width="200" height="38" rx="10" fill="#ffffff" stroke="#e2d6cc" />
+  <rect x="830" y="220" width="90" height="38" rx="16" fill="#f9efe6" stroke="#e2d6cc" />
+  <text x="854" y="245" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">导入</text>
+
+  <text x="940" y="205" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">批量导出</text>
+  <rect x="940" y="220" width="110" height="38" rx="16" fill="#f9efe6" stroke="#e2d6cc" />
+  <text x="968" y="245" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">导出白名单</text>
+
+  <rect x="100" y="310" width="1000" height="300" rx="18" fill="#ffffff" stroke="#e2d6cc" />
+  <text x="120" y="342" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">白名单列表</text>
+  <circle cx="130" cy="370" r="6" fill="#d86b4b" />
+  <text x="150" y="375" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">https://zhihu.com</text>
+  <circle cx="130" cy="398" r="6" fill="#d86b4b" />
+  <text x="150" y="403" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">https://example.com/docs</text>
+
+  <rect x="780" y="620" width="130" height="36" rx="16" fill="#f9efe6" stroke="#e2d6cc" />
+  <text x="808" y="644" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">移除选中</text>
+  <rect x="920" y="620" width="110" height="36" rx="16" fill="#ffffff" stroke="#e2d6cc" />
+  <text x="948" y="644" font-family="Segoe UI, sans-serif" font-size="12" fill="#6a5f57">清空全部</text>
+</svg>

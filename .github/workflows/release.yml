@@ -1,0 +1,37 @@
+name: Build Extension Zip
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare package
+        run: |
+          mkdir -p dist
+          zip -r dist/bookmark-cleaner-extension.zip . \
+            -x ".git/*" \
+               ".github/*" \
+               "dist/*" \
+               "screenshots/*"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: bookmark-cleaner-extension
+          path: dist/bookmark-cleaner-extension.zip
+
+      - name: Publish release asset
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/bookmark-cleaner-extension.zip

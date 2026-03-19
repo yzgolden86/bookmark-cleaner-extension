@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookmark Cleaner</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div class="title">
+          <p class="eyebrow">书签管家</p>
+          <h1>Bookmark Cleaner</h1>
+          <p class="subtitle">扫描、标记、清理：让书签保持可用和整洁。</p>
+        </div>
+        <div class="metrics">
+          <div class="metric">
+            <span class="label">书签总数</span>
+            <span class="value" id="total-count">0</span>
+          </div>
+          <div class="metric">
+            <span class="label">有效链接</span>
+            <span class="value success" id="valid-count">0</span>
+          </div>
+          <div class="metric">
+            <span class="label">失效链接</span>
+            <span class="value danger" id="broken-count">0</span>
+          </div>
+          <div class="metric">
+            <span class="label">重复 URL</span>
+            <span class="value warn" id="duplicate-count">0</span>
+          </div>
+          <div class="metric">
+            <span class="label">可疑链接</span>
+            <span class="value unknown" id="unknown-count">0</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="toolbar">
+        <div class="controls">
+          <button class="btn primary" id="scan-btn">开始扫描</button>
+          <button class="btn ghost" id="stop-btn" disabled>停止</button>
+          <button class="btn soft" id="retry-btn" disabled>重试失败</button>
+          <button class="btn soft" id="export-csv-btn" disabled>导出 CSV</button>
+          <button class="btn soft" id="export-json-btn" disabled>导出 JSON</button>
+          <button class="btn soft" id="whitelist-btn">白名单管理</button>
+        </div>
+        <div class="settings">
+          <label class="toggle">
+            <input type="checkbox" id="auto-remove" />
+            <span>同目录重复自动清理</span>
+          </label>
+          <label class="field">
+            <span>并发数</span>
+            <input type="number" id="concurrency" min="1" max="40" />
+          </label>
+          <label class="field">
+            <span>超时(ms)</span>
+            <input type="number" id="timeout" min="2000" max="20000" step="500" />
+          </label>
+          <label class="field">
+            <span>过滤</span>
+            <select id="filter">
+              <option value="all">全部</option>
+              <option value="valid">仅有效</option>
+              <option value="broken">仅失效</option>
+              <option value="unknown">仅可疑</option>
+              <option value="duplicate">仅重复</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <section class="panel whitelist" id="whitelist-panel">
+        <div class="panel-header">
+          <h2>白名单管理</h2>
+          <button class="btn ghost" id="close-whitelist">收起</button>
+        </div>
+        <div class="whitelist-actions">
+          <div class="field">
+            <span>手动添加</span>
+            <input type="text" id="whitelist-input" placeholder="https://example.com" />
+            <button class="btn soft" id="whitelist-add">添加</button>
+          </div>
+          <div class="field">
+            <span>批量导入</span>
+            <input type="file" id="whitelist-file" accept="application/json,.json" />
+            <button class="btn soft" id="whitelist-import">导入</button>
+          </div>
+          <div class="field">
+            <span>批量导出</span>
+            <button class="btn soft" id="whitelist-export">导出白名单</button>
+          </div>
+        </div>
+        <div class="whitelist-list" id="whitelist-list"></div>
+        <div class="whitelist-footer">
+          <button class="btn soft" id="whitelist-remove">移除选中</button>
+          <button class="btn ghost" id="whitelist-clear">清空全部</button>
+        </div>
+      </section>
+
+      <section class="status" id="status">
+        <div class="spinner" id="spinner"></div>
+        <div>
+          <p class="status-title" id="status-title">准备就绪</p>
+          <p class="status-detail" id="status-detail">点击开始扫描以检查全部书签。</p>
+        </div>
+      </section>
+
+      <section class="content">
+        <aside class="tree" id="tree"></aside>
+        <main class="list" id="list"></main>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
